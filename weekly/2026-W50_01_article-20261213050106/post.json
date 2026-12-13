@@ -1,0 +1,18 @@
+{
+  "id": "2026-W50_01_article-20261213050106",
+  "type": "weekly",
+  "status": "ready",
+  "caption_de": "Drei neue Verkäufe auf Etsy in dieser Woche – das macht immer wieder Freude! 🎉 Hinter den Kulissen lief bei digipicshop gerade richtig viel: Unsere Wochenposts W45–W49 wurden vollautomatisch auf Facebook und Instagram veröffentlicht. Fünf Bugs in der Pipeline behoben und mehrere Verbesserungen umgesetzt. Unsere Videos bekommen jetzt automatisch eine Tonspur – ein schöner Schritt. Der wöchentliche Compliance-Fill läuft weiter, auch wenn Etsy ihn kurz als Bot blockiert hat. Was ich gelernt habe: Automatisierung spart Zeit, braucht aber immer wieder eine menschliche Entscheidung. Nächste Woche schauen wir, ob Kalender-Woche 50 pünktlich erscheint! #digipicshop #digitalart #wallpaperdesign #etsyshop #automation",
+  "caption_en": "Three new Etsy sales this week – always a great feeling! 🎉 Behind the scenes at digipicshop, things have been moving fast: weekly posts W45–W49 went live automatically on Facebook and Instagram. We fixed five pipeline bugs and shipped several improvements. Our videos now get a soundtrack added automatically – a nice milestone. The weekly compliance fill is still running, even after Etsy briefly mistook it for a bot. The big takeaway: automation saves time, but still needs a human call every now and then. Next week we'll see if week 50 drops on schedule! #digipicshop #digitalart #wallpaperdesign #etsyseller #contentautomation",
+  "cta_de": "Falls euch die Evolution dieser Bilder interessiert, schaut mal hier: https://digipicshopdesigns.etsy.com",
+  "cta_en": "If you're curious how these images evolved, take a look: https://digipicshopdesigns.etsy.com",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Susderk/social-media-assets/main/weekly/2026-W50_01_article-20261213050106/image.png"
+  ],
+  "github_target_folder": "weekly/2026-W50_01_article-20261213050106",
+  "github_shas": {
+    "image.png": "719c386e749a2b98ac2a375d9b521a826550fc1a"
+  },
+  "created_at": "2026-12-13T05:01:06.868006",
+  "uploaded_at": "2026-12-13T05:01:12.781331"
+}
